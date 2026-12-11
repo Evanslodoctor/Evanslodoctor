@@ -100,14 +100,16 @@ You can reach me through the links above.
 
 ---
 
-## 📊 GitHub Stats
+## GitHub
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Evanslodoctor&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Evanslodoctor&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <a href="https://github.com/Evanslodoctor"><img src="https://img.shields.io/badge/GitHub-Evanslodoctor-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
+  <a href="https://github.com/Evanslodoctor?tab=repositories"><img src="https://img.shields.io/badge/Browse-Repositories-0e75b6?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
+  <a href="https://github.com/Evanslodoctor?tab=followers"><img src="https://img.shields.io/github/followers/Evanslodoctor?style=for-the-badge&logo=github&label=Followers&color=0e75b6" alt="Followers" /></a>
 </p>
 
 ---
+
 ## Let's Work Together
 
 I'm open to full-stack development, machine learning and AI engineering, and training roles. I'm especially interested in projects that involve payment integrations, WhatsApp automation, AI and RAG systems, business management platforms, and securing both the applications and the models behind them.
@@ -115,9 +117,9 @@ I'm open to full-stack development, machine learning and AI engineering, and tra
 If you're hiring, building something, or want a developer to run a workshop or training, get in touch.
 
 <p align="center">
-  <a href="https://prodevevans.netlify.app/">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/lodoctor/">LinkedIn</a> ·
-  <a href="mailto:evanschaun2@gmail.com">Email</a>
+  <a href="https://prodevevans.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-ProDevEvans-0e75b6?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/lodoctor/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:evanschaun2@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <p align="center"><i>"It's never over till it's over."</i></p>
