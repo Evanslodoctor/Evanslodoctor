@@ -108,15 +108,16 @@ You can reach me through the links above.
 </p>
 
 ---
+## Let's Work Together
 
-## 🤝 Let's Work Together
+I'm open to full-stack development, machine learning and AI engineering, and training roles. I'm especially interested in projects that involve payment integrations, WhatsApp automation, AI and RAG systems, business management platforms, and securing both the applications and the models behind them.
 
-I'm interested in full-stack roles and projects involving **payment integrations, WhatsApp automation, AI/RAG systems and business management platforms**.
+If you're hiring, building something, or want a developer to run a workshop or training, get in touch.
 
 <p align="center">
-  <a href="https://prodevevans.netlify.app/"><b>View my portfolio</b></a> ·
-  <a href="https://www.linkedin.com/in/lodoctor/"><b>Connect on LinkedIn</b></a> ·
-  <a href="mailto:evanschaun2@gmail.com"><b>Email me</b></a>
+  <a href="https://prodevevans.netlify.app/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/lodoctor/">LinkedIn</a> ·
+  <a href="mailto:evanschaun2@gmail.com">Email</a>
 </p>
 
 <p align="center"><i>"It's never over till it's over."</i></p>
