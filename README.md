@@ -58,6 +58,14 @@ You can reach me through the links above.
   <img src="https://skillicons.dev/icons?i=mysql,postgres,aws,git,github,jenkins,powerbi" alt="Data and DevOps skills" />
 </p>
 
+**Machine Learning**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,pandas,numpy" alt="Machine learning frameworks" />
+</p>
+
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+
 **AI & Integrations**
 
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
@@ -65,7 +73,6 @@ You can reach me through the links above.
 ![RAG](https://img.shields.io/badge/RAG-Vector_DBs-0e75b6?style=for-the-badge)
 ![WhatsApp](https://img.shields.io/badge/WhatsApp_Business_API-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)
 ![M-Pesa](https://img.shields.io/badge/M--Pesa_Integration-00A650?style=for-the-badge)
-
 ---
 
 ## 💼 What I've Been Building
