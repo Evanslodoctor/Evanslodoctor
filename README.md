@@ -17,17 +17,25 @@
 
 ---
 
-## 🚀 About Me
+##  About Me
 
-I'm a **Full-Stack Software Developer** based in **Nairobi, Kenya** with 3+ years of experience building web applications, payment integrations, and AI-enabled business systems. I graduated with **First Class Honours** in Computer Science from Meru University of Science and Technology, ranking **1st in my department**.
+## About Me
 
-- 💼 Software Developer at **Excelle Insights** (since May 2025)
-- 💳 I integrate **M-Pesa**, **Cooperative Bank** APIs and the **WhatsApp Business API** into real business systems
-- 🤖 I build with **LLMs, LangChain and RAG** to automate customer communication
-- 🎓 Former trainer: taught 100+ students software development and technical skills
-- 🏅 Registered professional member of the **Association of Computing Practitioners of Kenya (ACPK)**
-- 📫 Open to opportunities: reach me via the links above
+I'm a full-stack developer in Nairobi. I build business software that handles real money and real customers: payment flows, ordering systems, and messaging tools that save teams hours of manual work.
 
+At Excelle Insights, where I've worked since May 2025, I connect M-Pesa, Cooperative Bank and WhatsApp to the systems businesses run on every day. Lately I've been adding AI to that work, using LLMs, LangChain and RAG to build assistants that answer customers on WhatsApp and pass the hard questions to a human.
+
+Before that, I spent a year at Digiview Training Institute teaching software development to more than 100 students while also running the institute's website and building its student management system. I graduated from Meru University of Science and Technology with First Class Honours in Computer Science, ranking first in my department, and I'm a registered member of the Association of Computing Practitioners of Kenya (ACPK).
+
+I'm passionate about ML security and application security. As more products put AI in front of customers and connect it to payments and private data, I want to help build systems that are safe as well as smart, from API security, authentication and encryption to protecting AI features from misuse.
+
+I'm open to roles and projects in:
+
+- Full-stack development
+- Machine learning and AI engineering
+- Training and mentoring
+
+You can reach me through the links above.
 ---
 
 ## 🛠️ Tech Stack
